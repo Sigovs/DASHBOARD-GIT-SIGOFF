@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-03T05:16:41.036Z"
+    "errorAt": "2026-12-04T06:07:30.137Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-03T05:16:41.124Z"
+    "errorAt": "2026-12-04T06:07:30.185Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -888,9 +888,9 @@
   "Ferrari-of-Puerto-Rico": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/Ferrari-of-Puerto-Rico/",
-    "sourceKey": "beb178ef7547",
-    "capturedAt": "2026-11-20T14:13:36.158Z",
-    "pushedAt": "2026-11-19T19:05:39Z",
+    "sourceKey": "017b48172c0e",
+    "capturedAt": "2026-12-04T06:07:35.017Z",
+    "pushedAt": "2026-12-04T04:59:21Z",
     "file": "ferrari-of-puerto-rico.webp",
     "fileSm": "ferrari-of-puerto-rico@sm.webp",
     "bytes": 128094,
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-03T05:16:40.792Z"
+    "errorAt": "2026-12-04T06:07:29.996Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-03T05:16:40.919Z"
+    "errorAt": "2026-12-04T06:07:30.053Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -976,12 +976,12 @@
   "Gold-Coast-Motors": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/Gold-Coast-Motors/",
-    "sourceKey": "82679db23a52",
-    "capturedAt": "2026-12-03T05:16:40.944Z",
-    "pushedAt": "2026-12-02T22:23:29Z",
+    "sourceKey": "5feb6b5507f3",
+    "capturedAt": "2026-12-04T06:07:29.940Z",
+    "pushedAt": "2026-12-03T21:21:27Z",
     "file": "gold-coast-motors.webp",
     "fileSm": "gold-coast-motors@sm.webp",
-    "bytes": 74452,
+    "bytes": 78266,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -989,9 +989,9 @@
   "Exotic-Motors-Midwest-": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/Exotic-Motors-Midwest-/",
-    "sourceKey": "39ec47596155",
-    "capturedAt": "2026-12-03T05:16:39.015Z",
-    "pushedAt": "2026-12-03T01:03:40Z",
+    "sourceKey": "d12c48213889",
+    "capturedAt": "2026-12-04T06:07:29.881Z",
+    "pushedAt": "2026-12-03T07:48:19Z",
     "file": "exotic-motors-midwest.webp",
     "fileSm": "exotic-motors-midwest@sm.webp",
     "bytes": 104978,
@@ -1002,9 +1002,9 @@
   "TARMAC": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/TARMAC/",
-    "sourceKey": "ade8e0ada571",
-    "capturedAt": "2026-12-03T05:16:40.953Z",
-    "pushedAt": "2026-12-02T19:13:35Z",
+    "sourceKey": "45dd3caf4fa4",
+    "capturedAt": "2026-12-04T06:07:30.008Z",
+    "pushedAt": "2026-12-03T21:39:54Z",
     "file": "tarmac.webp",
     "fileSm": "tarmac@sm.webp",
     "bytes": 110250,
