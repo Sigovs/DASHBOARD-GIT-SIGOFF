@@ -128,6 +128,10 @@
       "category": "Automotive",
       "subtitle": "by Alex Manos"
     },
+    "block_zero": {
+      "title": "Block Zero",
+      "category": "Client Sites"
+    },
     "CARLOFT": {
       "title": "Carloft",
       "category": "Automotive"
@@ -242,6 +246,10 @@
     },
     "LAKE-FOREST": {
       "title": "Lake Forest",
+      "category": "Client Sites"
+    },
+    "LOSGATOS_Temerario": {
+      "title": "Losgatos Temerario",
       "category": "Client Sites"
     },
     "LUXCARS": {
