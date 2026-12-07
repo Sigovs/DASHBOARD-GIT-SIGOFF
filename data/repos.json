@@ -1,11 +1,156 @@
 {
-  "generatedAt": "2026-12-06T14:31:49.599Z",
+  "generatedAt": "2026-12-07T17:23:15.598Z",
   "owner": "Sigovs",
   "ownerUrl": "https://github.com/Sigovs",
   "ownerName": "Alexander Sigoff",
   "avatarUrl": "https://avatars.githubusercontent.com/u/141369706?v=4",
-  "count": 71,
+  "count": 72,
   "repos": [
+    {
+      "name": "Exotic-Motors-Midwest-Preview",
+      "fullName": "Sigovs/Exotic-Motors-Midwest-Preview",
+      "description": "Exotic Motors Midwest: website design preview (not the live site)",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "visibility": "public",
+      "htmlUrl": "https://github.com/Sigovs/Exotic-Motors-Midwest-Preview",
+      "cloneUrl": "https://github.com/Sigovs/Exotic-Motors-Midwest-Preview.git",
+      "sshUrl": "git@github.com:Sigovs/Exotic-Motors-Midwest-Preview.git",
+      "defaultBranch": "main",
+      "language": "HTML",
+      "topics": [],
+      "sizeKb": 31616,
+      "stars": 0,
+      "createdAt": "2026-12-07T06:48:20Z",
+      "updatedAt": "2026-12-07T06:48:50Z",
+      "pushedAt": "2026-12-07T07:05:21Z",
+      "homepage": null,
+      "hasPages": true,
+      "pagesStatus": "built",
+      "previewUrl": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/",
+      "previewSource": "pages",
+      "previewStatus": 200,
+      "repoImage": null,
+      "repoImageKind": null,
+      "versions": [
+        {
+          "file": "index.html",
+          "stem": "index",
+          "base": "index",
+          "variant": 1,
+          "label": "Main",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/index.html"
+        }
+      ],
+      "pages": [
+        {
+          "file": "about.html",
+          "stem": "about",
+          "base": "about",
+          "variant": 1,
+          "label": "About",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/about.html"
+        },
+        {
+          "file": "faq-contact.html",
+          "stem": "faq-contact",
+          "base": "faq-contact",
+          "variant": 1,
+          "label": "Faq Contact",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/faq-contact.html"
+        },
+        {
+          "file": "how-it-works.html",
+          "stem": "how-it-works",
+          "base": "how-it-works",
+          "variant": 1,
+          "label": "How It Works",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/how-it-works.html"
+        },
+        {
+          "file": "inventory.html",
+          "stem": "inventory",
+          "base": "inventory",
+          "variant": 1,
+          "label": "Inventory",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/inventory.html"
+        },
+        {
+          "file": "privacy-policy.html",
+          "stem": "privacy-policy",
+          "base": "privacy-policy",
+          "variant": 1,
+          "label": "Privacy Policy",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/privacy-policy.html"
+        },
+        {
+          "file": "sitemap.html",
+          "stem": "sitemap",
+          "base": "sitemap",
+          "variant": 1,
+          "label": "Sitemap",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/sitemap.html"
+        },
+        {
+          "file": "terms.html",
+          "stem": "terms",
+          "base": "terms",
+          "variant": 1,
+          "label": "Terms",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/terms.html"
+        },
+        {
+          "file": "vehicle-16m.html",
+          "stem": "vehicle-16m",
+          "base": "vehicle-16m",
+          "variant": 1,
+          "label": "Vehicle 16m",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/vehicle-16m.html"
+        },
+        {
+          "file": "vehicle-aperta.html",
+          "stem": "vehicle-aperta",
+          "base": "vehicle-aperta",
+          "variant": 1,
+          "label": "Vehicle Aperta",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/vehicle-aperta.html"
+        },
+        {
+          "file": "vehicle-f12tdf.html",
+          "stem": "vehicle-f12tdf",
+          "base": "vehicle-f12tdf",
+          "variant": 1,
+          "label": "Vehicle F12tdf",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/vehicle-f12tdf.html"
+        },
+        {
+          "file": "vehicle-huracan.html",
+          "stem": "vehicle-huracan",
+          "base": "vehicle-huracan",
+          "variant": 1,
+          "label": "Vehicle Huracan",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/vehicle-huracan.html"
+        },
+        {
+          "file": "vehicle-sf90.html",
+          "stem": "vehicle-sf90",
+          "base": "vehicle-sf",
+          "variant": 90,
+          "label": "Vehicle SF 90",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/vehicle-sf90.html"
+        },
+        {
+          "file": "why-consign.html",
+          "stem": "why-consign",
+          "base": "why-consign",
+          "variant": 1,
+          "label": "Why Consign",
+          "url": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/why-consign.html"
+        }
+      ],
+      "subsites": []
+    },
     {
       "name": "block_zero",
       "fullName": "Sigovs/block_zero",
@@ -492,11 +637,11 @@
       "defaultBranch": "main",
       "language": "JavaScript",
       "topics": [],
-      "sizeKb": 32238,
+      "sizeKb": 32690,
       "stars": 0,
       "createdAt": "2026-09-03T20:40:23Z",
       "updatedAt": "2026-11-12T14:54:07Z",
-      "pushedAt": "2026-12-05T14:32:44Z",
+      "pushedAt": "2026-12-06T14:32:03Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",

@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-06T14:31:50.767Z"
+    "errorAt": "2026-12-07T17:23:16.120Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-06T14:31:50.912Z"
+    "errorAt": "2026-12-07T17:23:16.452Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-06T14:31:50.751Z"
+    "errorAt": "2026-12-07T17:23:16.051Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-06T14:31:50.844Z"
+    "errorAt": "2026-12-07T17:23:16.231Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1073,6 +1073,19 @@
     "file": "block-zero.webp",
     "fileSm": "block-zero@sm.webp",
     "bytes": 462288,
+    "width": 1600,
+    "height": 1000,
+    "error": null
+  },
+  "Exotic-Motors-Midwest-Preview": {
+    "source": "screenshot",
+    "ref": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/",
+    "sourceKey": "d443c32623d0",
+    "capturedAt": "2026-12-07T17:23:22.447Z",
+    "pushedAt": "2026-12-07T07:05:21Z",
+    "file": "exotic-motors-midwest-preview.webp",
+    "fileSm": "exotic-motors-midwest-preview@sm.webp",
+    "bytes": 158420,
     "width": 1600,
     "height": 1000,
     "error": null
