@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-08T16:54:40.880Z"
+    "errorAt": "2026-12-09T19:08:20.459Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-08T16:54:41.017Z"
+    "errorAt": "2026-12-09T19:08:20.673Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-08T16:54:40.902Z"
+    "errorAt": "2026-12-09T19:08:20.463Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-08T16:54:40.913Z"
+    "errorAt": "2026-12-09T19:08:20.569Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1028,9 +1028,9 @@
   "ZT": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/ZT/",
-    "sourceKey": "143f9ee19685",
-    "capturedAt": "2026-12-02T00:01:04.947Z",
-    "pushedAt": "2026-12-01T18:38:01Z",
+    "sourceKey": "6ab7035dc945",
+    "capturedAt": "2026-12-09T19:08:23.981Z",
+    "pushedAt": "2026-12-09T18:24:55Z",
     "file": "zt.webp",
     "fileSm": "zt@sm.webp",
     "bytes": 53814,
