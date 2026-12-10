@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-09T19:08:20.459Z"
+    "errorAt": "2026-12-10T21:00:48.252Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -94,12 +94,12 @@
   "AAN_PPREVIEW_CHICAGOMOTORCARS": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_PPREVIEW_CHICAGOMOTORCARS/",
-    "sourceKey": "f2119bf6a39c",
-    "capturedAt": "2026-09-07T01:14:41.679Z",
-    "pushedAt": "2026-09-01T05:41:25Z",
+    "sourceKey": "3b5526086397",
+    "capturedAt": "2026-12-10T21:00:59.171Z",
+    "pushedAt": "2026-12-10T20:57:46Z",
     "file": "aan-ppreview-chicagomotorcars.webp",
     "fileSm": "aan-ppreview-chicagomotorcars@sm.webp",
-    "bytes": 97146,
+    "bytes": 96588,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-09T19:08:20.673Z"
+    "errorAt": "2026-12-10T21:00:51.997Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -849,9 +849,9 @@
   "TUSCON": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/TUSCON/",
-    "sourceKey": "65a0aaa7ffc5",
-    "capturedAt": "2026-12-05T14:31:13.317Z",
-    "pushedAt": "2026-12-04T21:49:17Z",
+    "sourceKey": "8defe388de87",
+    "capturedAt": "2026-12-10T21:00:53.569Z",
+    "pushedAt": "2026-12-09T21:04:54Z",
     "file": "tuscon.webp",
     "fileSm": "tuscon@sm.webp",
     "bytes": 241716,
@@ -875,9 +875,9 @@
   "PRESTIGE_LAMBO": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/PRESTIGE_LAMBO/site/",
-    "sourceKey": "040c6e500721",
-    "capturedAt": "2026-11-21T13:34:56.594Z",
-    "pushedAt": "2026-11-20T18:26:30Z",
+    "sourceKey": "f159f19d8e9b",
+    "capturedAt": "2026-12-10T21:00:54.366Z",
+    "pushedAt": "2026-12-10T07:23:21Z",
     "file": "prestige-lambo.webp",
     "fileSm": "prestige-lambo@sm.webp",
     "bytes": 101388,
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-09T19:08:20.463Z"
+    "errorAt": "2026-12-10T21:00:48.248Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-09T19:08:20.569Z"
+    "errorAt": "2026-12-10T21:00:48.397Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1028,9 +1028,9 @@
   "ZT": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/ZT/",
-    "sourceKey": "6ab7035dc945",
-    "capturedAt": "2026-12-09T19:08:23.981Z",
-    "pushedAt": "2026-12-09T18:24:55Z",
+    "sourceKey": "1936d5397772",
+    "capturedAt": "2026-12-10T21:00:51.815Z",
+    "pushedAt": "2026-12-10T20:59:51Z",
     "file": "zt.webp",
     "fileSm": "zt@sm.webp",
     "bytes": 53814,
