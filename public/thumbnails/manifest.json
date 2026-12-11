@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-10T21:00:48.252Z"
+    "errorAt": "2026-12-11T22:08:11.016Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -29,9 +29,9 @@
   "BHCC": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/BHCC/",
-    "sourceKey": "e6d2e88b18cc",
-    "capturedAt": "2026-12-02T00:01:07.477Z",
-    "pushedAt": "2026-11-30T23:39:36Z",
+    "sourceKey": "1dc82c4e464e",
+    "capturedAt": "2026-12-11T22:08:25.079Z",
+    "pushedAt": "2026-12-11T02:10:21Z",
     "file": "bhcc.webp",
     "fileSm": "bhcc@sm.webp",
     "bytes": 132028,
@@ -94,9 +94,9 @@
   "AAN_PPREVIEW_CHICAGOMOTORCARS": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_PPREVIEW_CHICAGOMOTORCARS/",
-    "sourceKey": "3b5526086397",
-    "capturedAt": "2026-12-10T21:00:59.171Z",
-    "pushedAt": "2026-12-10T20:57:46Z",
+    "sourceKey": "c93dee4de448",
+    "capturedAt": "2026-12-11T22:08:32.098Z",
+    "pushedAt": "2026-12-10T21:59:25Z",
     "file": "aan-ppreview-chicagomotorcars.webp",
     "fileSm": "aan-ppreview-chicagomotorcars@sm.webp",
     "bytes": 96588,
@@ -224,12 +224,12 @@
   "-Exotic-Motorsports-of-Oklahoma": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/-Exotic-Motorsports-of-Oklahoma/",
-    "sourceKey": "da2e33d2bf4b",
-    "capturedAt": "2026-09-07T01:14:58.471Z",
-    "pushedAt": "2026-08-20T07:49:52Z",
+    "sourceKey": "96fb7ba4e4b3",
+    "capturedAt": "2026-12-11T22:08:32.189Z",
+    "pushedAt": "2026-12-10T23:14:29Z",
     "file": "exotic-motorsports-of-oklahoma.webp",
     "fileSm": "exotic-motorsports-of-oklahoma@sm.webp",
-    "bytes": 87444,
+    "bytes": 93934,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-10T21:00:51.997Z"
+    "errorAt": "2026-12-11T22:08:25.313Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -719,12 +719,12 @@
   "AAN_RESSELLER_THEMEKIT_Alex": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_RESSELLER_THEMEKIT_Alex/",
-    "sourceKey": "b934ba6fb4f6",
-    "capturedAt": "2026-11-24T15:59:53.748Z",
-    "pushedAt": "2026-11-24T08:28:11Z",
+    "sourceKey": "1f6570286120",
+    "capturedAt": "2026-12-11T22:08:28.966Z",
+    "pushedAt": "2026-12-11T19:37:23Z",
     "file": "aan-resseller-themekit-alex.webp",
     "fileSm": "aan-resseller-themekit-alex@sm.webp",
-    "bytes": 133116,
+    "bytes": 133348,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-10T21:00:48.248Z"
+    "errorAt": "2026-12-11T22:08:16.973Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-10T21:00:48.397Z"
+    "errorAt": "2026-12-11T22:08:17.243Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1015,12 +1015,12 @@
   "aan-gen11-v3-preview": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/aan-gen11-v3-preview/",
-    "sourceKey": "a759ab3137f1",
-    "capturedAt": "2026-11-24T15:59:50.957Z",
-    "pushedAt": "2026-11-24T02:35:25Z",
+    "sourceKey": "a9c9aecc1468",
+    "capturedAt": "2026-12-11T22:08:27.362Z",
+    "pushedAt": "2026-12-11T19:37:14Z",
     "file": "aan-gen11-v3-preview.webp",
     "fileSm": "aan-gen11-v3-preview@sm.webp",
-    "bytes": 125518,
+    "bytes": 124010,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -1028,12 +1028,12 @@
   "ZT": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/ZT/",
-    "sourceKey": "1936d5397772",
-    "capturedAt": "2026-12-10T21:00:51.815Z",
-    "pushedAt": "2026-12-10T20:59:51Z",
+    "sourceKey": "ad70e727e374",
+    "capturedAt": "2026-12-11T22:08:14.832Z",
+    "pushedAt": "2026-12-10T21:43:18Z",
     "file": "zt.webp",
     "fileSm": "zt@sm.webp",
-    "bytes": 53814,
+    "bytes": 53798,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -1080,12 +1080,25 @@
   "Exotic-Motors-Midwest-Preview": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/Exotic-Motors-Midwest-Preview/",
-    "sourceKey": "d443c32623d0",
-    "capturedAt": "2026-12-07T17:23:22.447Z",
-    "pushedAt": "2026-12-07T07:05:21Z",
+    "sourceKey": "7e66c8821dc8",
+    "capturedAt": "2026-12-11T22:08:16.722Z",
+    "pushedAt": "2026-12-11T18:20:06Z",
     "file": "exotic-motors-midwest-preview.webp",
     "fileSm": "exotic-motors-midwest-preview@sm.webp",
     "bytes": 158420,
+    "width": 1600,
+    "height": 1000,
+    "error": null
+  },
+  "mclarensanfrancisco": {
+    "source": "screenshot",
+    "ref": "https://sigovs.github.io/mclarensanfrancisco/",
+    "sourceKey": "daef7fba6ab2",
+    "capturedAt": "2026-12-11T22:08:17.044Z",
+    "pushedAt": "2026-12-11T18:29:01Z",
+    "file": "mclarensanfrancisco.webp",
+    "fileSm": "mclarensanfrancisco@sm.webp",
+    "bytes": 86396,
     "width": 1600,
     "height": 1000,
     "error": null
