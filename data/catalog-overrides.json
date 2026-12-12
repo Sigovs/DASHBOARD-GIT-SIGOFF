@@ -84,6 +84,10 @@
       "subtitle": "AAN version",
       "category": "AAN"
     },
+    "AAN_HOME": {
+      "title": "AAN Home",
+      "category": "AAN"
+    },
     "AAN_MASTER_2026": {
       "title": "AAN Master 2026",
       "subtitle": "Master template",
@@ -169,6 +173,10 @@
     "DUPONT": {
       "title": "Dupont",
       "category": "Client Sites"
+    },
+    "Executive-Motor-Carz": {
+      "title": "Executive Motor Carz",
+      "category": "Automotive"
     },
     "Exotic-Motors-Midwest-": {
       "title": "Exotic Motors Midwest",
