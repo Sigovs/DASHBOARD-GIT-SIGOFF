@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-14T22:57:32.101Z"
+    "errorAt": "2026-12-16T01:22:51.850Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-14T22:57:33.767Z"
+    "errorAt": "2026-12-16T01:23:09.344Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -719,12 +719,12 @@
   "AAN_RESSELLER_THEMEKIT_Alex": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_RESSELLER_THEMEKIT_Alex/",
-    "sourceKey": "dc33c7f89bf1",
-    "capturedAt": "2026-12-12T20:53:18.274Z",
-    "pushedAt": "2026-12-12T11:27:39Z",
+    "sourceKey": "f91a72824856",
+    "capturedAt": "2026-12-16T01:23:10.538Z",
+    "pushedAt": "2026-12-16T01:19:40Z",
     "file": "aan-resseller-themekit-alex.webp",
     "fileSm": "aan-resseller-themekit-alex@sm.webp",
-    "bytes": 130676,
+    "bytes": 133426,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -784,9 +784,9 @@
   "CARLOFT": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/CARLOFT/",
-    "sourceKey": "e8eb4e8bcf2c",
-    "capturedAt": "2026-11-20T14:13:45.693Z",
-    "pushedAt": "2026-11-20T00:33:51Z",
+    "sourceKey": "b70c5c7b719c",
+    "capturedAt": "2026-12-16T01:23:09.749Z",
+    "pushedAt": "2026-12-15T22:36:57Z",
     "file": "carloft.webp",
     "fileSm": "carloft@sm.webp",
     "bytes": 232480,
@@ -849,9 +849,9 @@
   "TUSCON": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/TUSCON/",
-    "sourceKey": "8defe388de87",
-    "capturedAt": "2026-12-10T21:00:53.569Z",
-    "pushedAt": "2026-12-09T21:04:54Z",
+    "sourceKey": "2f0cb29d3f8c",
+    "capturedAt": "2026-12-16T01:23:07.910Z",
+    "pushedAt": "2026-12-15T23:25:37Z",
     "file": "tuscon.webp",
     "fileSm": "tuscon@sm.webp",
     "bytes": 241716,
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-14T22:57:32.214Z"
+    "errorAt": "2026-12-16T01:22:58.690Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-14T22:57:32.341Z"
+    "errorAt": "2026-12-16T01:22:58.852Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1015,12 +1015,12 @@
   "aan-gen11-v3-preview": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/aan-gen11-v3-preview/",
-    "sourceKey": "96f867a72a4a",
-    "capturedAt": "2026-12-13T20:04:40.442Z",
-    "pushedAt": "2026-12-13T08:21:14Z",
+    "sourceKey": "d0d24017c2ea",
+    "capturedAt": "2026-12-16T01:23:02.778Z",
+    "pushedAt": "2026-12-16T01:19:42Z",
     "file": "aan-gen11-v3-preview.webp",
     "fileSm": "aan-gen11-v3-preview@sm.webp",
-    "bytes": 125598,
+    "bytes": 125696,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -1106,9 +1106,9 @@
   "Executive-Motor-Carz": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/Executive-Motor-Carz/",
-    "sourceKey": "136b28d9140c",
-    "capturedAt": "2026-12-14T22:57:31.973Z",
-    "pushedAt": "2026-12-14T20:26:09Z",
+    "sourceKey": "fef071ab4f1f",
+    "capturedAt": "2026-12-16T01:22:58.536Z",
+    "pushedAt": "2026-12-15T22:57:07Z",
     "file": "executive-motor-carz.webp",
     "fileSm": "executive-motor-carz@sm.webp",
     "bytes": 105102,
@@ -1119,12 +1119,12 @@
   "AAN_HOME": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_HOME/",
-    "sourceKey": "170ba07bb3b5",
-    "capturedAt": "2026-12-14T22:57:34.011Z",
-    "pushedAt": "2026-12-14T11:38:09Z",
+    "sourceKey": "caa4c464e43f",
+    "capturedAt": "2026-12-16T01:23:01.391Z",
+    "pushedAt": "2026-12-16T01:07:34Z",
     "file": "aan-home.webp",
     "fileSm": "aan-home@sm.webp",
-    "bytes": 131454,
+    "bytes": 131146,
     "width": 1600,
     "height": 1000,
     "error": null

@@ -1,51 +1,11 @@
 {
-  "generatedAt": "2026-12-14T22:57:26.419Z",
+  "generatedAt": "2026-12-16T01:22:51.405Z",
   "owner": "Sigovs",
   "ownerUrl": "https://github.com/Sigovs",
   "ownerName": "Alexander Sigoff",
   "avatarUrl": "https://avatars.githubusercontent.com/u/141369706?v=4",
   "count": 76,
   "repos": [
-    {
-      "name": "Private-Collection-Motors",
-      "fullName": "Sigovs/Private-Collection-Motors",
-      "description": null,
-      "private": false,
-      "fork": false,
-      "archived": false,
-      "visibility": "public",
-      "htmlUrl": "https://github.com/Sigovs/Private-Collection-Motors",
-      "cloneUrl": "https://github.com/Sigovs/Private-Collection-Motors.git",
-      "sshUrl": "git@github.com:Sigovs/Private-Collection-Motors.git",
-      "defaultBranch": "main",
-      "language": "CSS",
-      "topics": [],
-      "sizeKb": 25871,
-      "stars": 0,
-      "createdAt": "2026-12-14T21:45:56Z",
-      "updatedAt": "2026-12-14T21:48:00Z",
-      "pushedAt": "2026-12-14T22:07:31Z",
-      "homepage": null,
-      "hasPages": true,
-      "pagesStatus": "built",
-      "previewUrl": "https://sigovs.github.io/Private-Collection-Motors/",
-      "previewSource": "pages",
-      "previewStatus": 200,
-      "repoImage": null,
-      "repoImageKind": null,
-      "versions": [
-        {
-          "file": "index.html",
-          "stem": "index",
-          "base": "index",
-          "variant": 1,
-          "label": "Main",
-          "url": "https://sigovs.github.io/Private-Collection-Motors/index.html"
-        }
-      ],
-      "pages": [],
-      "subsites": []
-    },
     {
       "name": "AAN_HOME",
       "fullName": "Sigovs/AAN_HOME",
@@ -58,13 +18,13 @@
       "cloneUrl": "https://github.com/Sigovs/AAN_HOME.git",
       "sshUrl": "git@github.com:Sigovs/AAN_HOME.git",
       "defaultBranch": "main",
-      "language": "HTML",
+      "language": "CSS",
       "topics": [],
-      "sizeKb": 56685,
+      "sizeKb": 87348,
       "stars": 0,
       "createdAt": "2026-12-12T12:16:43Z",
-      "updatedAt": "2026-12-14T12:22:08Z",
-      "pushedAt": "2026-12-14T11:38:09Z",
+      "updatedAt": "2026-12-15T20:20:48Z",
+      "pushedAt": "2026-12-16T01:07:34Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -112,6 +72,46 @@
       "subsites": []
     },
     {
+      "name": "Private-Collection-Motors",
+      "fullName": "Sigovs/Private-Collection-Motors",
+      "description": null,
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "visibility": "public",
+      "htmlUrl": "https://github.com/Sigovs/Private-Collection-Motors",
+      "cloneUrl": "https://github.com/Sigovs/Private-Collection-Motors.git",
+      "sshUrl": "git@github.com:Sigovs/Private-Collection-Motors.git",
+      "defaultBranch": "main",
+      "language": "CSS",
+      "topics": [],
+      "sizeKb": 25871,
+      "stars": 0,
+      "createdAt": "2026-12-14T21:45:56Z",
+      "updatedAt": "2026-12-14T21:48:00Z",
+      "pushedAt": "2026-12-14T22:07:31Z",
+      "homepage": null,
+      "hasPages": true,
+      "pagesStatus": "built",
+      "previewUrl": "https://sigovs.github.io/Private-Collection-Motors/",
+      "previewSource": "pages",
+      "previewStatus": 200,
+      "repoImage": null,
+      "repoImageKind": null,
+      "versions": [
+        {
+          "file": "index.html",
+          "stem": "index",
+          "base": "index",
+          "variant": 1,
+          "label": "Main",
+          "url": "https://sigovs.github.io/Private-Collection-Motors/index.html"
+        }
+      ],
+      "pages": [],
+      "subsites": []
+    },
+    {
       "name": "Executive-Motor-Carz",
       "fullName": "Sigovs/Executive-Motor-Carz",
       "description": null,
@@ -125,11 +125,11 @@
       "defaultBranch": "main",
       "language": "HTML",
       "topics": [],
-      "sizeKb": 201181,
+      "sizeKb": 203156,
       "stars": 0,
       "createdAt": "2026-12-12T10:44:55Z",
       "updatedAt": "2026-12-12T10:52:14Z",
-      "pushedAt": "2026-12-14T20:26:09Z",
+      "pushedAt": "2026-12-15T22:57:07Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -522,11 +522,11 @@
       "defaultBranch": "main",
       "language": "JavaScript",
       "topics": [],
-      "sizeKb": 31565,
+      "sizeKb": 26260,
       "stars": 0,
       "createdAt": "2026-11-16T14:58:31Z",
       "updatedAt": "2026-11-16T14:58:56Z",
-      "pushedAt": "2026-12-13T08:21:14Z",
+      "pushedAt": "2026-12-16T01:19:42Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -561,14 +561,6 @@
           "variant": 1,
           "label": "Review Status",
           "url": "https://sigovs.github.io/aan-gen11-v3-preview/review-status.html"
-        },
-        {
-          "file": "round2.html",
-          "stem": "round2",
-          "base": "round",
-          "variant": 2,
-          "label": "Round 2",
-          "url": "https://sigovs.github.io/aan-gen11-v3-preview/round2.html"
         }
       ],
       "subsites": []
@@ -830,11 +822,11 @@
       "defaultBranch": "main",
       "language": "JavaScript",
       "topics": [],
-      "sizeKb": 35753,
+      "sizeKb": 36126,
       "stars": 0,
       "createdAt": "2026-09-03T20:40:23Z",
       "updatedAt": "2026-11-12T14:54:07Z",
-      "pushedAt": "2026-12-13T20:05:21Z",
+      "pushedAt": "2026-12-14T22:58:19Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -2454,7 +2446,7 @@
       "stars": 0,
       "createdAt": "2026-09-11T20:59:14Z",
       "updatedAt": "2026-10-30T08:36:51Z",
-      "pushedAt": "2026-12-12T11:27:39Z",
+      "pushedAt": "2026-12-16T01:19:40Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -2587,11 +2579,11 @@
       "defaultBranch": "main",
       "language": "HTML",
       "topics": [],
-      "sizeKb": 44255,
+      "sizeKb": 44380,
       "stars": 0,
       "createdAt": "2026-10-16T22:58:58Z",
       "updatedAt": "2026-10-24T07:21:20Z",
-      "pushedAt": "2026-12-09T21:04:54Z",
+      "pushedAt": "2026-12-15T23:25:37Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -2660,6 +2652,14 @@
           "url": "https://sigovs.github.io/TUSCON/financing_v5.html"
         },
         {
+          "file": "financing_fonts.html",
+          "stem": "financing_fonts",
+          "base": "financing_fonts",
+          "variant": 1,
+          "label": "Financing Fonts",
+          "url": "https://sigovs.github.io/TUSCON/financing_fonts.html"
+        },
+        {
           "file": "index_experiment.html",
           "stem": "index_experiment",
           "base": "index_experiment",
@@ -2692,6 +2692,14 @@
           "url": "https://sigovs.github.io/TUSCON/index_experiment_4.html"
         },
         {
+          "file": "index_fonts.html",
+          "stem": "index_fonts",
+          "base": "index_fonts",
+          "variant": 1,
+          "label": "Index Fonts",
+          "url": "https://sigovs.github.io/TUSCON/index_fonts.html"
+        },
+        {
           "file": "inventory_v4.html",
           "stem": "inventory_v4",
           "base": "inventory",
@@ -2706,6 +2714,14 @@
           "variant": 5,
           "label": "Inventory 5",
           "url": "https://sigovs.github.io/TUSCON/inventory_v5.html"
+        },
+        {
+          "file": "inventory_fonts.html",
+          "stem": "inventory_fonts",
+          "base": "inventory_fonts",
+          "variant": 1,
+          "label": "Inventory Fonts",
+          "url": "https://sigovs.github.io/TUSCON/inventory_fonts.html"
         },
         {
           "file": "inventory_v4_2.html",
@@ -2724,12 +2740,28 @@
           "url": "https://sigovs.github.io/TUSCON/privacy_v5.html"
         },
         {
+          "file": "privacy_fonts.html",
+          "stem": "privacy_fonts",
+          "base": "privacy_fonts",
+          "variant": 1,
+          "label": "Privacy Fonts",
+          "url": "https://sigovs.github.io/TUSCON/privacy_fonts.html"
+        },
+        {
           "file": "sell_v5.html",
           "stem": "sell_v5",
           "base": "sell",
           "variant": 5,
           "label": "Sell 5",
           "url": "https://sigovs.github.io/TUSCON/sell_v5.html"
+        },
+        {
+          "file": "sell_fonts.html",
+          "stem": "sell_fonts",
+          "base": "sell_fonts",
+          "variant": 1,
+          "label": "Sell Fonts",
+          "url": "https://sigovs.github.io/TUSCON/sell_fonts.html"
         },
         {
           "file": "sitemap_v5.html",
@@ -2740,12 +2772,28 @@
           "url": "https://sigovs.github.io/TUSCON/sitemap_v5.html"
         },
         {
+          "file": "sitemap_fonts.html",
+          "stem": "sitemap_fonts",
+          "base": "sitemap_fonts",
+          "variant": 1,
+          "label": "Sitemap Fonts",
+          "url": "https://sigovs.github.io/TUSCON/sitemap_fonts.html"
+        },
+        {
           "file": "sold_v5.html",
           "stem": "sold_v5",
           "base": "sold",
           "variant": 5,
           "label": "Sold 5",
           "url": "https://sigovs.github.io/TUSCON/sold_v5.html"
+        },
+        {
+          "file": "sold_fonts.html",
+          "stem": "sold_fonts",
+          "base": "sold_fonts",
+          "variant": 1,
+          "label": "Sold Fonts",
+          "url": "https://sigovs.github.io/TUSCON/sold_fonts.html"
         },
         {
           "file": "terms_v5.html",
@@ -2756,12 +2804,116 @@
           "url": "https://sigovs.github.io/TUSCON/terms_v5.html"
         },
         {
+          "file": "terms_fonts.html",
+          "stem": "terms_fonts",
+          "base": "terms_fonts",
+          "variant": 1,
+          "label": "Terms Fonts",
+          "url": "https://sigovs.github.io/TUSCON/terms_fonts.html"
+        },
+        {
           "file": "vehicle_v4.html",
           "stem": "vehicle_v4",
           "base": "vehicle",
           "variant": 4,
           "label": "Vehicle 4",
           "url": "https://sigovs.github.io/TUSCON/vehicle_v4.html"
+        },
+        {
+          "file": "vehicle_fonts_1912-marsh-metz.html",
+          "stem": "vehicle_fonts_1912-marsh-metz",
+          "base": "vehicle_fonts_1912-marsh-metz",
+          "variant": 1,
+          "label": "Vehicle Fonts 1912 Marsh Metz",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1912-marsh-metz.html"
+        },
+        {
+          "file": "vehicle_fonts_1932-ford-blown-original-henry-steel-3-window-coupe.html",
+          "stem": "vehicle_fonts_1932-ford-blown-original-henry-steel-3-window-coupe",
+          "base": "vehicle_fonts_1932-ford-blown-original-henry-steel-3-window-coupe",
+          "variant": 1,
+          "label": "Vehicle Fonts 1932 Ford Blown Original Henry Steel 3 Window Coupe",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1932-ford-blown-original-henry-steel-3-window-coupe.html"
+        },
+        {
+          "file": "vehicle_fonts_1946-ford-coupe-blown-hh-flathead.html",
+          "stem": "vehicle_fonts_1946-ford-coupe-blown-hh-flathead",
+          "base": "vehicle_fonts_1946-ford-coupe-blown-hh-flathead",
+          "variant": 1,
+          "label": "Vehicle Fonts 1946 Ford Coupe Blown Hh Flathead",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1946-ford-coupe-blown-hh-flathead.html"
+        },
+        {
+          "file": "vehicle_fonts_1954-bsa-a7-shooting-star-daytona-race-bike.html",
+          "stem": "vehicle_fonts_1954-bsa-a7-shooting-star-daytona-race-bike",
+          "base": "vehicle_fonts_1954-bsa-a7-shooting-star-daytona-race-bike",
+          "variant": 1,
+          "label": "Vehicle Fonts 1954 Bsa a 7 Shooting Star Daytona Race Bike",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1954-bsa-a7-shooting-star-daytona-race-bike.html"
+        },
+        {
+          "file": "vehicle_fonts_1954-hillegass-sprint-car.html",
+          "stem": "vehicle_fonts_1954-hillegass-sprint-car",
+          "base": "vehicle_fonts_1954-hillegass-sprint-car",
+          "variant": 1,
+          "label": "Vehicle Fonts 1954 Hillegass Sprint Car",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1954-hillegass-sprint-car.html"
+        },
+        {
+          "file": "vehicle_fonts_1956-oldsmobile-88.html",
+          "stem": "vehicle_fonts_1956-oldsmobile-88",
+          "base": "vehicle_fonts_1956-oldsmobile",
+          "variant": 88,
+          "label": "Vehicle Fonts 1956 Oldsmobile 88",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1956-oldsmobile-88.html"
+        },
+        {
+          "file": "vehicle_fonts_1959-harley-davidson-hells-angels-69-movie-bike.html",
+          "stem": "vehicle_fonts_1959-harley-davidson-hells-angels-69-movie-bike",
+          "base": "vehicle_fonts_1959-harley-davidson-hells-angels-69-movie-bike",
+          "variant": 1,
+          "label": "Vehicle Fonts 1959 Harley Davidson Hells Angels 69 Movie Bike",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1959-harley-davidson-hells-angels-69-movie-bike.html"
+        },
+        {
+          "file": "vehicle_fonts_1963-ford-falcon-coming-soon.html",
+          "stem": "vehicle_fonts_1963-ford-falcon-coming-soon",
+          "base": "vehicle_fonts_1963-ford-falcon-coming-soon",
+          "variant": 1,
+          "label": "Vehicle Fonts 1963 Ford Falcon Coming Soon",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1963-ford-falcon-coming-soon.html"
+        },
+        {
+          "file": "vehicle_fonts_1973-lincoln-town-coupe-coming-soon.html",
+          "stem": "vehicle_fonts_1973-lincoln-town-coupe-coming-soon",
+          "base": "vehicle_fonts_1973-lincoln-town-coupe-coming-soon",
+          "variant": 1,
+          "label": "Vehicle Fonts 1973 Lincoln Town Coupe Coming Soon",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1973-lincoln-town-coupe-coming-soon.html"
+        },
+        {
+          "file": "vehicle_fonts_1983-don-yenko-imsa-camaro.html",
+          "stem": "vehicle_fonts_1983-don-yenko-imsa-camaro",
+          "base": "vehicle_fonts_1983-don-yenko-imsa-camaro",
+          "variant": 1,
+          "label": "Vehicle Fonts 1983 Don Yenko Imsa Camaro",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1983-don-yenko-imsa-camaro.html"
+        },
+        {
+          "file": "vehicle_fonts_1995-corvette-indianapolis-500-pace-car-edition.html",
+          "stem": "vehicle_fonts_1995-corvette-indianapolis-500-pace-car-edition",
+          "base": "vehicle_fonts_1995-corvette-indianapolis-500-pace-car-edition",
+          "variant": 1,
+          "label": "Vehicle Fonts 1995 Corvette Indianapolis 500 Pace Car Edition",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_1995-corvette-indianapolis-500-pace-car-edition.html"
+        },
+        {
+          "file": "vehicle_fonts_2005-cadillac-xlr-with-32k-miles.html",
+          "stem": "vehicle_fonts_2005-cadillac-xlr-with-32k-miles",
+          "base": "vehicle_fonts_2005-cadillac-xlr-with-32k-miles",
+          "variant": 1,
+          "label": "Vehicle Fonts 2005 Cadillac Xlr with 32k Miles",
+          "url": "https://sigovs.github.io/TUSCON/vehicle_fonts_2005-cadillac-xlr-with-32k-miles.html"
         },
         {
           "file": "vehicle_v4_1912-marsh-metz.html",
@@ -3674,11 +3826,11 @@
       "defaultBranch": "main",
       "language": "JavaScript",
       "topics": [],
-      "sizeKb": 41004,
+      "sizeKb": 41445,
       "stars": 0,
       "createdAt": "2026-10-01T00:52:00Z",
       "updatedAt": "2026-10-01T01:19:54Z",
-      "pushedAt": "2026-11-20T00:33:51Z",
+      "pushedAt": "2026-12-15T22:36:57Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -3735,6 +3887,14 @@
           "variant": 6,
           "label": "Version 6",
           "url": "https://sigovs.github.io/CARLOFT/index_v6.html"
+        },
+        {
+          "file": "index_v7.html",
+          "stem": "index_v7",
+          "base": "index",
+          "variant": 7,
+          "label": "Version 7",
+          "url": "https://sigovs.github.io/CARLOFT/index_v7.html"
         }
       ],
       "pages": [
@@ -3771,6 +3931,14 @@
           "url": "https://sigovs.github.io/CARLOFT/inventory_v6.html"
         },
         {
+          "file": "inventory_v7.html",
+          "stem": "inventory_v7",
+          "base": "inventory",
+          "variant": 7,
+          "label": "Inventory 7",
+          "url": "https://sigovs.github.io/CARLOFT/inventory_v7.html"
+        },
+        {
           "file": "style-guide.html",
           "stem": "style-guide",
           "base": "style-guide",
@@ -3793,6 +3961,14 @@
           "variant": 6,
           "label": "Vehicle 6",
           "url": "https://sigovs.github.io/CARLOFT/vehicle_v6.html"
+        },
+        {
+          "file": "vehicle_v7.html",
+          "stem": "vehicle_v7",
+          "base": "vehicle",
+          "variant": 7,
+          "label": "Vehicle 7",
+          "url": "https://sigovs.github.io/CARLOFT/vehicle_v7.html"
         }
       ],
       "subsites": []
