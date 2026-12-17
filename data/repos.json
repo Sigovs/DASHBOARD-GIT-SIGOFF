@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:08:13.401Z",
+  "generatedAt": "2026-12-17T11:47:07.011Z",
   "owner": "Sigovs",
   "ownerUrl": "https://github.com/Sigovs",
   "ownerName": "Alexander Sigoff",
@@ -18,13 +18,13 @@
       "cloneUrl": "https://github.com/Sigovs/AAN_HOME.git",
       "sshUrl": "git@github.com:Sigovs/AAN_HOME.git",
       "defaultBranch": "main",
-      "language": "JavaScript",
+      "language": "HTML",
       "topics": [],
-      "sizeKb": 95710,
+      "sizeKb": 102409,
       "stars": 0,
       "createdAt": "2026-12-12T12:16:43Z",
-      "updatedAt": "2026-12-16T02:07:38Z",
-      "pushedAt": "2026-12-16T01:27:40Z",
+      "updatedAt": "2026-12-17T11:29:44Z",
+      "pushedAt": "2026-12-17T11:31:54Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -125,11 +125,11 @@
       "defaultBranch": "main",
       "language": "HTML",
       "topics": [],
-      "sizeKb": 203156,
+      "sizeKb": 216249,
       "stars": 0,
       "createdAt": "2026-12-12T10:44:55Z",
       "updatedAt": "2026-12-12T10:52:14Z",
-      "pushedAt": "2026-12-15T22:57:07Z",
+      "pushedAt": "2026-12-17T02:31:00Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -522,11 +522,11 @@
       "defaultBranch": "main",
       "language": "JavaScript",
       "topics": [],
-      "sizeKb": 30414,
+      "sizeKb": 30654,
       "stars": 0,
       "createdAt": "2026-11-16T14:58:31Z",
       "updatedAt": "2026-11-16T14:58:56Z",
-      "pushedAt": "2026-12-16T01:34:54Z",
+      "pushedAt": "2026-12-16T20:35:28Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -822,11 +822,11 @@
       "defaultBranch": "main",
       "language": "JavaScript",
       "topics": [],
-      "sizeKb": 37122,
+      "sizeKb": 37610,
       "stars": 0,
       "createdAt": "2026-09-03T20:40:23Z",
       "updatedAt": "2026-11-12T14:54:07Z",
-      "pushedAt": "2026-12-16T01:25:27Z",
+      "pushedAt": "2026-12-16T16:08:45Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -2442,11 +2442,11 @@
       "defaultBranch": "main",
       "language": "JavaScript",
       "topics": [],
-      "sizeKb": 145822,
+      "sizeKb": 146211,
       "stars": 0,
       "createdAt": "2026-09-11T20:59:14Z",
       "updatedAt": "2026-10-30T08:36:51Z",
-      "pushedAt": "2026-12-16T01:34:53Z",
+      "pushedAt": "2026-12-16T20:35:27Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -3826,11 +3826,11 @@
       "defaultBranch": "main",
       "language": "JavaScript",
       "topics": [],
-      "sizeKb": 41445,
+      "sizeKb": 41894,
       "stars": 0,
       "createdAt": "2026-10-01T00:52:00Z",
       "updatedAt": "2026-10-01T01:19:54Z",
-      "pushedAt": "2026-12-15T22:36:57Z",
+      "pushedAt": "2026-12-16T22:11:20Z",
       "homepage": null,
       "hasPages": true,
       "pagesStatus": "built",
@@ -3895,9 +3895,41 @@
           "variant": 7,
           "label": "Version 7",
           "url": "https://sigovs.github.io/CARLOFT/index_v7.html"
+        },
+        {
+          "file": "index_v8.html",
+          "stem": "index_v8",
+          "base": "index",
+          "variant": 8,
+          "label": "Version 8",
+          "url": "https://sigovs.github.io/CARLOFT/index_v8.html"
         }
       ],
       "pages": [
+        {
+          "file": "about_v8.html",
+          "stem": "about_v8",
+          "base": "about",
+          "variant": 8,
+          "label": "About 8",
+          "url": "https://sigovs.github.io/CARLOFT/about_v8.html"
+        },
+        {
+          "file": "classics_v8.html",
+          "stem": "classics_v8",
+          "base": "classics",
+          "variant": 8,
+          "label": "Classics 8",
+          "url": "https://sigovs.github.io/CARLOFT/classics_v8.html"
+        },
+        {
+          "file": "finance_v8.html",
+          "stem": "finance_v8",
+          "base": "finance",
+          "variant": 8,
+          "label": "Finance 8",
+          "url": "https://sigovs.github.io/CARLOFT/finance_v8.html"
+        },
         {
           "file": "index_v2_2.html",
           "stem": "index_v2_2",
@@ -3939,6 +3971,30 @@
           "url": "https://sigovs.github.io/CARLOFT/inventory_v7.html"
         },
         {
+          "file": "inventory_v8.html",
+          "stem": "inventory_v8",
+          "base": "inventory",
+          "variant": 8,
+          "label": "Inventory 8",
+          "url": "https://sigovs.github.io/CARLOFT/inventory_v8.html"
+        },
+        {
+          "file": "sell_v8.html",
+          "stem": "sell_v8",
+          "base": "sell",
+          "variant": 8,
+          "label": "Sell 8",
+          "url": "https://sigovs.github.io/CARLOFT/sell_v8.html"
+        },
+        {
+          "file": "service_v8.html",
+          "stem": "service_v8",
+          "base": "service",
+          "variant": 8,
+          "label": "Service 8",
+          "url": "https://sigovs.github.io/CARLOFT/service_v8.html"
+        },
+        {
           "file": "style-guide.html",
           "stem": "style-guide",
           "base": "style-guide",
@@ -3969,6 +4025,14 @@
           "variant": 7,
           "label": "Vehicle 7",
           "url": "https://sigovs.github.io/CARLOFT/vehicle_v7.html"
+        },
+        {
+          "file": "vehicle_v8.html",
+          "stem": "vehicle_v8",
+          "base": "vehicle",
+          "variant": 8,
+          "label": "Vehicle 8",
+          "url": "https://sigovs.github.io/CARLOFT/vehicle_v8.html"
         }
       ],
       "subsites": []
