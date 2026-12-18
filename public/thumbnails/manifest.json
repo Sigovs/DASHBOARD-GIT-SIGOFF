@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-17T11:47:07.362Z"
+    "errorAt": "2026-12-18T11:28:11.557Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -29,9 +29,9 @@
   "BHCC": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/BHCC/",
-    "sourceKey": "1dc82c4e464e",
-    "capturedAt": "2026-12-11T22:08:25.079Z",
-    "pushedAt": "2026-12-11T02:10:21Z",
+    "sourceKey": "93e6cb6c8486",
+    "capturedAt": "2026-12-18T11:28:18.547Z",
+    "pushedAt": "2026-12-17T22:49:48Z",
     "file": "bhcc.webp",
     "fileSm": "bhcc@sm.webp",
     "bytes": 132028,
@@ -237,12 +237,12 @@
   "PATTON": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/PATTON/mockup/",
-    "sourceKey": "8601f8879354",
-    "capturedAt": "2026-09-07T01:15:08.890Z",
-    "pushedAt": "2026-08-12T20:15:10Z",
+    "sourceKey": "c761e53ceec9",
+    "capturedAt": "2026-12-18T11:28:16.006Z",
+    "pushedAt": "2026-12-18T00:49:26Z",
     "file": "patton.webp",
     "fileSm": "patton@sm.webp",
-    "bytes": 135482,
+    "bytes": 135152,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-17T11:47:16.100Z"
+    "errorAt": "2026-12-18T11:28:16.142Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-17T11:47:12.811Z"
+    "errorAt": "2026-12-18T11:28:11.637Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-17T11:47:12.941Z"
+    "errorAt": "2026-12-18T11:28:11.730Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1119,12 +1119,12 @@
   "AAN_HOME": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_HOME/",
-    "sourceKey": "02dc8da8e0cf",
-    "capturedAt": "2026-12-17T11:47:14.882Z",
-    "pushedAt": "2026-12-17T11:31:54Z",
+    "sourceKey": "889e6add1d90",
+    "capturedAt": "2026-12-18T11:28:17.379Z",
+    "pushedAt": "2026-12-18T00:40:56Z",
     "file": "aan-home.webp",
     "fileSm": "aan-home@sm.webp",
-    "bytes": 131060,
+    "bytes": 130988,
     "width": 1600,
     "height": 1000,
     "error": null
