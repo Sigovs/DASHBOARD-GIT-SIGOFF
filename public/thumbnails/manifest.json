@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-21T13:15:10.341Z"
+    "errorAt": "2026-12-22T12:50:16.518Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-21T13:15:10.430Z"
+    "errorAt": "2026-12-22T12:50:16.753Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -914,14 +914,14 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-21T13:15:10.270Z"
+    "errorAt": "2026-12-22T12:50:16.501Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/PRESTIGE-_MARINE/",
-    "sourceKey": "96de16648c38",
-    "capturedAt": "2026-11-10T13:38:02.641Z",
-    "pushedAt": "2026-11-10T08:58:18Z",
+    "sourceKey": "85e041759e3a",
+    "capturedAt": "2026-12-22T12:50:20.530Z",
+    "pushedAt": "2026-12-21T20:32:44Z",
     "file": "prestige-marine.webp",
     "fileSm": "prestige-marine@sm.webp",
     "bytes": 96526,
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-21T13:15:10.280Z"
+    "errorAt": "2026-12-22T12:50:16.612Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1119,12 +1119,12 @@
   "AAN_HOME": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_HOME/",
-    "sourceKey": "e2c2b57ec229",
-    "capturedAt": "2026-12-19T10:53:16.898Z",
-    "pushedAt": "2026-12-18T23:44:46Z",
+    "sourceKey": "4dfdeb61760e",
+    "capturedAt": "2026-12-22T12:50:15.572Z",
+    "pushedAt": "2026-12-22T00:49:56Z",
     "file": "aan-home.webp",
     "fileSm": "aan-home@sm.webp",
-    "bytes": 131258,
+    "bytes": 131430,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -1145,12 +1145,25 @@
   "DM-MOTORS": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/DM-MOTORS/",
-    "sourceKey": "12e94939cec8",
-    "capturedAt": "2026-12-19T10:53:16.903Z",
-    "pushedAt": "2026-12-18T22:41:52Z",
+    "sourceKey": "d76bd99c768a",
+    "capturedAt": "2026-12-22T12:50:16.890Z",
+    "pushedAt": "2026-12-21T18:21:21Z",
     "file": "dm-motors.webp",
     "fileSm": "dm-motors@sm.webp",
-    "bytes": 120228,
+    "bytes": 139746,
+    "width": 1600,
+    "height": 1000,
+    "error": null
+  },
+  "EXECUTIVE-ATUTORI": {
+    "source": "screenshot",
+    "ref": "https://sigovs.github.io/EXECUTIVE-ATUTORI/",
+    "sourceKey": "34f4473a6c70",
+    "capturedAt": "2026-12-22T12:50:15.630Z",
+    "pushedAt": "2026-12-21T16:39:49Z",
+    "file": "executive-atutori.webp",
+    "fileSm": "executive-atutori@sm.webp",
+    "bytes": 286160,
     "width": 1600,
     "height": 1000,
     "error": null
