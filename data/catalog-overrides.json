@@ -74,6 +74,10 @@
       "subtitle": "AAN preview build",
       "category": "AAN"
     },
+    "AAN_3D_SCENE": {
+      "title": "AAN 3D Scene",
+      "category": "AAN"
+    },
     "aan_gta_preview": {
       "title": "GTA Motorcars",
       "subtitle": "AAN preview build",
