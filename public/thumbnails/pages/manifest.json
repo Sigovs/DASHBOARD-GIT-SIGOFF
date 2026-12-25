@@ -4951,9 +4951,9 @@
     "file": "aan-home--index-v2.webp",
     "url": "https://sigovs.github.io/AAN_HOME/index_v2.html",
     "label": "Version 2",
-    "sourceKey": "f8ea434b131a",
-    "capturedAt": "2026-12-22T12:50:27.895Z",
-    "error": "page.screenshot: Timeout 30000ms exceeded."
+    "sourceKey": "66cb30517a99",
+    "capturedAt": "2026-12-25T12:25:25.884Z",
+    "error": null
   },
   "AAN_HOME/versions.html": {
     "repo": "AAN_HOME",
