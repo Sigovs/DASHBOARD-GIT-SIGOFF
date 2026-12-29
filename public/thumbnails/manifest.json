@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-28T14:35:24.286Z"
+    "errorAt": "2026-12-29T13:43:46.672Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-28T14:35:24.448Z"
+    "errorAt": "2026-12-29T13:43:56.096Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -719,12 +719,12 @@
   "AAN_RESSELLER_THEMEKIT_Alex": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_RESSELLER_THEMEKIT_Alex/",
-    "sourceKey": "2bbe1a352e20",
-    "capturedAt": "2026-12-24T12:38:07.965Z",
-    "pushedAt": "2026-12-23T18:42:19Z",
+    "sourceKey": "436c786aeeb9",
+    "capturedAt": "2026-12-29T13:43:57.634Z",
+    "pushedAt": "2026-12-28T22:57:46Z",
     "file": "aan-resseller-themekit-alex.webp",
     "fileSm": "aan-resseller-themekit-alex@sm.webp",
-    "bytes": 133234,
+    "bytes": 132942,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-28T14:35:24.292Z"
+    "errorAt": "2026-12-29T13:43:46.940Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-28T14:35:24.290Z"
+    "errorAt": "2026-12-29T13:43:47.017Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1015,12 +1015,12 @@
   "aan-gen11-v3-preview": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/aan-gen11-v3-preview/",
-    "sourceKey": "bab2e8e8f760",
-    "capturedAt": "2026-12-24T12:37:58.254Z",
-    "pushedAt": "2026-12-23T18:43:04Z",
+    "sourceKey": "ed8877b5c89c",
+    "capturedAt": "2026-12-29T13:43:56.537Z",
+    "pushedAt": "2026-12-28T22:58:04Z",
     "file": "aan-gen11-v3-preview.webp",
     "fileSm": "aan-gen11-v3-preview@sm.webp",
-    "bytes": 125608,
+    "bytes": 125718,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -1119,12 +1119,12 @@
   "AAN_HOME": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_HOME/",
-    "sourceKey": "dc5f8bf52f22",
-    "capturedAt": "2026-12-24T12:37:56.571Z",
-    "pushedAt": "2026-12-23T23:38:00Z",
+    "sourceKey": "d5a48db727fb",
+    "capturedAt": "2026-12-29T13:43:55.716Z",
+    "pushedAt": "2026-12-28T16:13:09Z",
     "file": "aan-home.webp",
     "fileSm": "aan-home@sm.webp",
-    "bytes": 131424,
+    "bytes": 131170,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -1180,5 +1180,10 @@
     "width": 1600,
     "height": 1000,
     "error": null
+  },
+  "The-Luxury-Collection-Walnut-Creek": {
+    "source": "screenshot",
+    "error": "HTTP 404",
+    "errorAt": "2026-12-29T13:43:46.801Z"
   }
 }
