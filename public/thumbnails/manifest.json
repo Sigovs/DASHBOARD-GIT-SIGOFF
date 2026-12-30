@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-29T13:43:46.672Z"
+    "errorAt": "2026-12-30T12:58:12.557Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-29T13:43:56.096Z"
+    "errorAt": "2026-12-30T12:58:12.754Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-29T13:43:46.940Z"
+    "errorAt": "2026-12-30T12:58:12.553Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-29T13:43:47.017Z"
+    "errorAt": "2026-12-30T12:58:12.681Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1119,12 +1119,12 @@
   "AAN_HOME": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_HOME/",
-    "sourceKey": "d5a48db727fb",
-    "capturedAt": "2026-12-29T13:43:55.716Z",
-    "pushedAt": "2026-12-28T16:13:09Z",
+    "sourceKey": "73a0a6231e3e",
+    "capturedAt": "2026-12-30T12:58:10.857Z",
+    "pushedAt": "2026-12-29T23:35:01Z",
     "file": "aan-home.webp",
     "fileSm": "aan-home@sm.webp",
-    "bytes": 131170,
+    "bytes": 131152,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -1184,6 +1184,32 @@
   "The-Luxury-Collection-Walnut-Creek": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-29T13:43:46.801Z"
+    "errorAt": "2026-12-30T12:58:02.740Z"
+  },
+  "Auto-Collection-of-Murfreesboro": {
+    "source": "screenshot",
+    "ref": "https://sigovs.github.io/Auto-Collection-of-Murfreesboro/",
+    "sourceKey": "9f81e5da93d1",
+    "capturedAt": "2026-12-30T12:58:10.946Z",
+    "pushedAt": "2026-12-29T22:22:39Z",
+    "file": "auto-collection-of-murfreesboro.webp",
+    "fileSm": "auto-collection-of-murfreesboro@sm.webp",
+    "bytes": 177130,
+    "width": 1600,
+    "height": 1000,
+    "error": null
+  },
+  "Koenigsegg-Chicago": {
+    "source": "screenshot",
+    "ref": "https://sigovs.github.io/Koenigsegg-Chicago/",
+    "sourceKey": "f29c40eafbf1",
+    "capturedAt": "2026-12-30T12:58:12.821Z",
+    "pushedAt": "2026-12-29T18:44:39Z",
+    "file": "koenigsegg-chicago.webp",
+    "fileSm": "koenigsegg-chicago@sm.webp",
+    "bytes": 101728,
+    "width": 1600,
+    "height": 1000,
+    "error": null
   }
 }
