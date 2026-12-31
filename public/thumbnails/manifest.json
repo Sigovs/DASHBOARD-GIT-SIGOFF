@@ -11,7 +11,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-30T12:58:12.557Z"
+    "errorAt": "2026-12-31T13:17:01.451Z"
   },
   "ferrari_aan": {
     "source": "repo-image",
@@ -545,7 +545,7 @@
     "width": 1600,
     "height": 1000,
     "error": "HTTP 404",
-    "errorAt": "2026-12-30T12:58:12.754Z"
+    "errorAt": "2026-12-31T13:17:01.924Z"
   },
   "_____GDBURO-SIGOFF-EXPERIMENTS/_buro test 3": {
     "source": "screenshot",
@@ -914,7 +914,7 @@
   "Gunther-Werks": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-30T12:58:12.553Z"
+    "errorAt": "2026-12-31T13:17:01.625Z"
   },
   "PRESTIGE-_MARINE": {
     "source": "screenshot",
@@ -958,7 +958,7 @@
   "Interstate-Motorsport": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-30T12:58:12.681Z"
+    "errorAt": "2026-12-31T13:17:01.738Z"
   },
   "Karma-of-Fuquay": {
     "source": "screenshot",
@@ -1119,12 +1119,12 @@
   "AAN_HOME": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/AAN_HOME/",
-    "sourceKey": "73a0a6231e3e",
-    "capturedAt": "2026-12-30T12:58:10.857Z",
-    "pushedAt": "2026-12-29T23:35:01Z",
+    "sourceKey": "3a7ef43cef32",
+    "capturedAt": "2026-12-31T13:17:08.231Z",
+    "pushedAt": "2026-12-31T00:50:30Z",
     "file": "aan-home.webp",
     "fileSm": "aan-home@sm.webp",
-    "bytes": 131152,
+    "bytes": 131452,
     "width": 1600,
     "height": 1000,
     "error": null
@@ -1184,17 +1184,17 @@
   "The-Luxury-Collection-Walnut-Creek": {
     "source": "screenshot",
     "error": "HTTP 404",
-    "errorAt": "2026-12-30T12:58:02.740Z"
+    "errorAt": "2026-12-31T13:17:01.365Z"
   },
   "Auto-Collection-of-Murfreesboro": {
     "source": "screenshot",
     "ref": "https://sigovs.github.io/Auto-Collection-of-Murfreesboro/",
-    "sourceKey": "9f81e5da93d1",
-    "capturedAt": "2026-12-30T12:58:10.946Z",
-    "pushedAt": "2026-12-29T22:22:39Z",
+    "sourceKey": "906834a6578f",
+    "capturedAt": "2026-12-31T13:17:08.324Z",
+    "pushedAt": "2026-12-30T19:26:56Z",
     "file": "auto-collection-of-murfreesboro.webp",
     "fileSm": "auto-collection-of-murfreesboro@sm.webp",
-    "bytes": 177130,
+    "bytes": 292258,
     "width": 1600,
     "height": 1000,
     "error": null
